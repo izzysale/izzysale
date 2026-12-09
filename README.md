@@ -2,7 +2,6 @@
 - 👀 I’m interested in coding and games!!
 - 🌱 I’m currently learning python / c++
 - 💞️ I’m looking to collaborate on anything for beginners!
-- 😄 Pronouns: she/her
 - ⚡ Fun fact: i like piano
 <!---
 izzysale/izzysale is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
